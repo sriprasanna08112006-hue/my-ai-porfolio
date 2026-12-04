@@ -1,4 +1,4 @@
 # my-ai-portfolio
 NAME : Sri Prasanna Venkatesh.N
-DEPT: 
-BRANCH: 
+DEPT: B.E
+BRANCH: Mechatronics
