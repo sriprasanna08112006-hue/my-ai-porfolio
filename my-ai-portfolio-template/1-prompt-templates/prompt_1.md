@@ -20,18 +20,21 @@ INSTRUCTIONS / CONSTRAINTS:Need to respond in 5 bullet points , under 100 words 
 |------|---------|-----------|--------|------|----------|
 | ChatGPT | before | 5 |  5|  4| 4 |
 | ChatGPT | after | 5 |  5|  3|  4|
-| Gemini | before |  |  |  |  |
-| Gemini | after |  |  |  |  |
-| Claude | before |  |  |  |  |
-| Claude | after |  |  |  |  |
-| Copilot | before |  |  |  |  |
-| Copilot | after |  |  |  |  |
+| Gemini | before |  5|  5|  3| 4 |
+| Gemini | after |  4|  5|  5|  4|
+| Claude | before |  5|  4|  5|  4|
+| Claude | after |  5|  3| 3 | 3 |
+| Copilot | before | 5 |  4|  4|  4|
+| Copilot | after |  5| 5 |5  |5  |
 
 ## Failure observed
+not covering all the contents
 
 ## Change made
+lines reduced, more basic
 
 ## Result after change
-Improved / No change / Worse
+Improved 
 
 ## Honest conclusion
+strong prompt improves the response quality
