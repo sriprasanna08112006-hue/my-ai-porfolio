@@ -33,12 +33,12 @@ The original version of the transformer architecture was proposed in the 2017 pa
 |------|---------|-----------|--------|------|----------|
 | ChatGPT | before | 5 |  5 | 5 | 5 |
 | ChatGPT | after | 5 | 5 | 5 | 5 |
-| Gemini | before |  |  |  |  |
-| Gemini | after |  |  |  |  |
-| Claude | before |  |  |  |  |
-| Claude | after |  |  |  |  |
-| Copilot | before |  |  |  |  |
-| Copilot | after |  |  |  |  |
+| Gemini | before |  5| 5 | 3 | 5 |
+| Gemini | after |  5|  4| 3 |  5|
+| Claude | before | 5 |  5| 3 | 5 |
+| Claude | after |  5|  4|  4|  5|
+| Copilot | before | 5 |  5|  3|  4|
+| Copilot | after |  5| 5 |  5|4  |
 
 ## Failure observed
 before prompt engineering ,it has lot of technical jargoons.
