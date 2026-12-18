@@ -1,7 +1,7 @@
 # Release-Notes-Generator
-# 📝 AI-Powered Release Notes Generator
+# AI-Powered Release Notes Generator
 
-## 📌 Project Overview
+## Project Overview
 
 The **AI-Powered Release Notes Generator** is a Python-based application that automatically generates professional software release notes and technical changelogs from Git commit records.
 
@@ -9,7 +9,7 @@ The application uses Artificial Intelligence (Groq API) to classify commits, sum
 
 It provides a simple and interactive dashboard built using Streamlit.
 
-## 🎯 Objectives
+## Objectives
 
 - Automate the process of generating software release notes.
 - Classify Git commits into meaningful categories.
@@ -18,7 +18,7 @@ It provides a simple and interactive dashboard built using Streamlit.
 - Improve the readability of software development updates.
 - Save time when preparing software release documentation.
 
-## ✨ Features
+## Features
 
 1. **CSV Dataset Upload** – Upload Git commit records using a CSV file.
 2. **Dataset Validation** – Check required columns and clean invalid records.
@@ -38,7 +38,7 @@ It provides a simple and interactive dashboard built using Streamlit.
 9. **Download Reports** – Download generated release notes and changelogs in Markdown format and classified commits in CSV format.
 10. **Category Visualization** – Display commit category counts using a bar chart.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -50,7 +50,7 @@ It provides a simple and interactive dashboard built using Streamlit.
 | JSON | Structured AI classification responses |
 | GitHub | Source code hosting and version control |
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 Release-Notes-Generator/
@@ -76,7 +76,7 @@ Release-Notes-Generator/
     └── technical_changelog.txt
 ```
 
-## 📊 Dataset Requirements
+## Dataset Requirements
 
 The application accepts Git commit records in CSV format.
 
@@ -100,7 +100,7 @@ def456,developer2,2026-08-22,fix: resolve login bug,2,v1.0.0
 ghi789,developer3,2026-08-23,perf: optimize database,4,v1.0.0
 ```
 
-## ⚙️ Installation and Setup
+## Installation and Setup
 
 ### Step 1: Clone the repository
 
@@ -150,7 +150,7 @@ streamlit run app.py
 
 The application will open in your browser.
 
-## 🚀 How to Use the Application
+## How to Use the Application
 
 1. Open the AI Release Notes Generator.
 2. Upload your Git commit CSV dataset or use the default dataset.
@@ -164,7 +164,7 @@ The application will open in your browser.
 10. Review the AI Classification results and category chart.
 11. Download the generated reports.
 
-## 📄 Generated Outputs
+## Generated Outputs
 
 The application generates three types of outputs:
 
@@ -189,19 +189,19 @@ The application generates three types of outputs:
 - Assigned commit categories
 - Category count visualization
 
-## 🔐 Security
+## Security
 
 - API keys are read from environment variables or Streamlit Secrets.
 - Sensitive credentials should not be committed to GitHub.
 - The `.env` file should be excluded using `.gitignore`.
 
-## 🧪 Testing
+## Testing
 
 The application includes dataset validation and error handling for missing CSV files, missing required columns, missing API keys, and AI generation failures.
 
 See `test-log.md` for the project's test log.
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
 - Direct integration with GitHub repositories.
 - Automated extraction of Git commit history.
@@ -209,7 +209,7 @@ See `test-log.md` for the project's test log.
 - Export release notes as PDF and HTML.
 - Advanced release analytics and visualizations.
 
-## 👨‍💻 Project Information
+##  Project Information
 
 **Project Name:** AI-Powered Release Notes Generator
 
