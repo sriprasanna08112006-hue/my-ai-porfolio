@@ -67,7 +67,7 @@ FORMAT / AUDIENCE / TONE:
 | ChatGPT | after | 5 | 5 | 5 | 5 |
 | Gemini | before |  3|  3| 3 | 3 |
 | Gemini | after | 5 | 5 |5  |5  |
-| Claude | before |  4|  3|  34|  |
+| Claude | before |  4|  3|  3|  4|
 | Claude | after | 5 |  5|  5| 5 |
 | Copilot | before | 4 |5  | 5 |4  |
 | Copilot | after | 5 | 5 |  5|  5|
