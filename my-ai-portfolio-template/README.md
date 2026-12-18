@@ -1,15 +1,15 @@
 # My AI Portfolio
 
-**Name:** 
+**Name:** Sri Prasanna Venkatesh.N
 **Course:** Generative AI 
-**Batch / Year:** 
+**Batch / Year:** B.E Mechatronics ,3rd year
 
 ## About me
-Write 2 to 3 lines about yourself.
+"I am a learner who believes in continuous improvement. I may not know everything today, but I am willing to learn, make mistakes, and try again. My goal is to become more knowledgeable, confident, and independent. I believe that small improvements every day can lead to great achievements in the future.
 
 ## Skills I learned
-- 
-- 
+- prompt engineering
+- python with DSA (basics)
 
 ## My work
 | Day | Folder | What is inside |
