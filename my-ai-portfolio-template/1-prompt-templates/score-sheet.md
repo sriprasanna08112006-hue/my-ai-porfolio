@@ -3,11 +3,11 @@
 ## Summary of my 5 prompts
 | Prompt | Best tool | Before avg | After avg | Improved? |
 |--------|-----------|-----------|-----------|-----------|
-| prompt-01 |  |  |  |  |
-| prompt-02 |  |  |  |  |
-| prompt-03 |  |  |  |  |
-| prompt-04 |  |  |  |  |
-| prompt-05 |  |  |  |  |
+| prompt-01 |chatgpt  |  |  |  |
+| prompt-02 |claude  |  |  |  |
+| prompt-03 |chatgpt|  |  |  |
+| prompt-04 | gemini|  |  |  |
+| prompt-05 | chatgpt|  |  |  |
 
 ## Prompt patterns at scale (10 emails)
 | Tool | Outputs in the correct format (out of 10) | Correct labels (out of 10) |
